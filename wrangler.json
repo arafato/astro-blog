@@ -11,4 +11,10 @@
     "enabled": true
   },
   "upload_source_maps": true
+  "routes": [
+    {
+      "pattern": "blog.arafato.win",
+      "custom_domain": true
+    }
+  ]
 }
